@@ -452,6 +452,13 @@ code {
   color: var(--text-secondary);
 }
 
+.card-summary {
+  margin: 0 0 1rem;
+  font-size: 0.875rem;
+  line-height: 1.55;
+  color: var(--text-secondary);
+}
+
 .metric-pill {
   flex-shrink: 0;
   font-family: var(--font-mono);
@@ -599,6 +606,65 @@ code {
 
 .section-foot {
   margin-top: 1rem;
+}
+
+/* Compact 1-Line Project Archive */
+.archive-list {
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.archive-item {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.72rem 1.15rem;
+  border-bottom: 1px solid var(--border);
+  transition: background-color 0.14s ease;
+}
+
+.archive-item:last-child {
+  border-bottom: none;
+}
+
+.archive-item:hover {
+  background: var(--surface-subtle);
+}
+
+.archive-main {
+  display: flex;
+  align-items: baseline;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.archive-name {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text);
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.archive-desc {
+  font-size: 0.84rem;
+  color: var(--text-secondary);
+  line-height: 1.45;
+}
+
+.archive-right {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  font-family: var(--font-mono);
+  font-size: 0.73rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 /* Blog Post Prose */
@@ -940,12 +1006,14 @@ code {
     padding: 1.35rem 1.2rem;
   }
 
-  .note-item {
+  .note-item,
+  .archive-item {
     flex-direction: column;
     gap: 0.25rem;
   }
 
-  .note-main {
+  .note-main,
+  .archive-main {
     flex-direction: column;
     gap: 0.15rem;
   }
@@ -982,7 +1050,7 @@ code {
   }
 }
 
-/* Print / A4 Resume PDF Export (Target: 2 clean pages) */
+/* Print / A4 Resume PDF Export (Target: 1 crisp page) */
 @media print {
   :root,
   [data-theme="dark"] {
@@ -998,14 +1066,14 @@ code {
 
   @page {
     size: A4;
-    margin: 0.38in 0.45in;
+    margin: 0.34in 0.44in;
   }
 
   body {
     background: #ffffff !important;
     color: #09090b !important;
-    font-size: 8.6pt;
-    line-height: 1.34;
+    font-size: 8.5pt;
+    line-height: 1.32;
   }
 
   .no-print,
@@ -1036,93 +1104,93 @@ code {
   }
 
   code {
-    font-size: 8pt;
-    padding: 0.04em 0.24em;
+    font-size: 7.8pt;
+    padding: 0.03em 0.22em;
     border-color: #d4d4d8;
     background: #f4f4f5;
   }
 
   .cv-header {
-    padding-bottom: 0.48rem;
+    padding-bottom: 0.42rem;
   }
 
   .cv-header h1 {
-    font-size: 15pt;
+    font-size: 14.5pt;
   }
 
   .cv-role {
-    font-size: 8pt;
+    font-size: 7.8pt;
   }
 
   .cv-contact {
-    margin-top: 0.22rem;
-    font-size: 8pt;
+    margin-top: 0.18rem;
+    font-size: 7.8pt;
   }
 
   .cv-summary {
-    margin-top: 0.45rem;
-    font-size: 8.4pt;
-    line-height: 1.36;
+    margin-top: 0.36rem;
+    font-size: 8.2pt;
+    line-height: 1.32;
   }
 
   .cv-section {
-    margin-top: 0.65rem;
+    margin-top: 0.55rem;
   }
 
   .cv-section h2 {
-    margin: 0 0 0.35rem;
-    padding-bottom: 0.14rem;
-    font-size: 7.6pt;
+    margin: 0 0 0.28rem;
+    padding-bottom: 0.12rem;
+    font-size: 7.5pt;
     page-break-after: avoid;
     break-after: avoid;
   }
 
   .cv-item {
-    margin-bottom: 0.46rem;
+    margin-bottom: 0.38rem;
     page-break-inside: avoid;
     break-inside: avoid;
   }
 
   .cv-item-title {
-    font-size: 8.9pt;
+    font-size: 8.7pt;
   }
 
   .cv-item-meta {
-    font-size: 7.4pt;
+    font-size: 7.3pt;
   }
 
   .cv-item-sub {
-    margin: 0.06rem 0 0.2rem;
-    font-size: 8.1pt;
+    margin: 0.04rem 0 0.16rem;
+    font-size: 7.9pt;
   }
 
   .cv-bullets {
-    margin-top: 0.15rem;
-    font-size: 8.1pt;
-    line-height: 1.33;
+    margin-top: 0.12rem;
+    font-size: 8pt;
+    line-height: 1.3;
   }
 
   .cv-bullets li {
-    margin-bottom: 0.12rem;
+    margin-bottom: 0.1rem;
   }
 
   .cv-psr {
-    margin-top: 0.12rem;
-    font-size: 8.1pt;
-    line-height: 1.33;
+    margin-top: 0.1rem;
+    font-size: 8pt;
+    line-height: 1.3;
   }
 
   .cv-skills-grid {
-    gap: 0.14rem;
-    font-size: 8.1pt;
-    line-height: 1.33;
+    gap: 0.12rem;
+    font-size: 8pt;
+    line-height: 1.3;
   }
 
   .cv-edu-grid {
     grid-template-columns: 1.3fr 1fr;
     gap: 0.75rem;
-    font-size: 8.1pt;
-    line-height: 1.33;
+    font-size: 8pt;
+    line-height: 1.3;
     page-break-inside: avoid;
     break-inside: avoid;
   }

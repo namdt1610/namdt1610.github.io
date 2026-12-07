@@ -23,7 +23,7 @@
       <span>&middot;</span>
       <a href="https://namdt1610.github.io" target="_blank" rel="noopener">namdt1610.github.io</a>
     </p>
-    <p class="cv-summary">Software Engineer specializing in high-concurrency backend systems, quantitative trading engines, database architecture, and production full-stack AI SaaS. Experienced in designing resilient distributed edge agents, low-latency order-book and transaction engines, algorithmic backtesting frameworks, and native Windows/Rust tooling.</p>
+    <p class="cv-summary">Backend, systems, and quantitative engineer specializing in low-latency Go/Rust engines, high-concurrency databases, and production full-stack AI software.</p>
   </header>
 
   <section class="cv-section">
@@ -35,23 +35,22 @@
       </div>
       <p class="cv-item-sub">IT Asset Management (ITAM): Distributed Telemetry System (<a href="https://github.com/namdt1610/itam-project" target="_blank" rel="noopener">github.com/namdt1610/itam-project</a>)</p>
       <ul class="cv-bullets">
-        <li><strong>Distributed Telemetry Agent:</strong> Built cross-platform Go agent harvesting real-time CPU, RAM, Disk, and top processes via <code>gopsutil v3</code> across 100+ edge workstations for centralized observability.</li>
-        <li><strong>Resilience &amp; Reliability:</strong> Implemented Circuit Breaker (100 req/s server cap) with configurable jitter (0-30s) and exponential backoff (5s &rarr; 10s &rarr; 20s) to absorb reconnect storms, maintaining 99.9% uptime.</li>
-        <li><strong>Performance Optimization:</strong> Cut agent memory footprint by &gt;60% (under 15MB); added log rotation (10MB x 7), automated startup SQLite backups, and 30-day data pruning.</li>
-        <li><strong>Security &amp; Operations:</strong> Secured endpoints with Bearer token auth and remote kill switch (sleep/exit); deployed via Windows GPO scheduled tasks and load-tested with 500 simulated agents.</li>
+        <li>Built cross-platform Go telemetry agent across 100+ workstations (<code>gopsutil v3</code>), cutting RAM &gt;60% (&lt;15MB) with a real-time HTMX dashboard.</li>
+        <li>Implemented Circuit Breaker (100 req/s cap), jitter (0-30s), and exponential backoff maintaining 99.9% uptime; load-tested to 500 simulated agents.</li>
+        <li>Secured endpoints with Bearer auth and remote kill switch; automated Windows GPO rollout, log rotation (10MB&times;7), SQLite backups, and 30-day pruning.</li>
       </ul>
     </div>
   </section>
 
   <section class="cv-section">
-    <h2>Key Projects</h2>
+    <h2>Selected Projects</h2>
 
     <div class="cv-item">
       <div class="cv-item-head">
-        <span class="cv-item-title">Radixify &mdash; Multi-Platform AI Linguistic SaaS &amp; Desktop Client (<a href="https://radixify.app" target="_blank" rel="noopener">radixify.app</a>)</span>
-        <span class="cv-item-meta">Next.js 15, TypeScript 5.9, PostgreSQL, C# / .NET 8, Chrome MV3</span>
+        <span class="cv-item-title">Radixify &mdash; AI Linguistic SaaS, Extension &amp; Desktop (<a href="https://radixify.app" target="_blank" rel="noopener">radixify.app</a>)</span>
+        <span class="cv-item-meta">Next.js 15, PostgreSQL, Chrome MV3, C# / .NET 8</span>
       </div>
-      <p class="cv-psr"><strong>Problem:</strong> Rote vocabulary memorization fails to teach root morphology, while browser-only tools interrupt desktop reading. <strong>Solution:</strong> Built full-stack SaaS with Morpheme DNA + syllable decomposition, SVG etymology trees, D3.js neuron maps, SM-2 flashcards, 4-provider AI waterfall (Gemini 2.5 Flash &rarr; DeepSeek V3 &rarr; GPT-4o-mini &rarr; Groq) with B1 English guardrails, L1/L2 cache, PayOS VietQR + Polar.sh checkout, Chrome Extension (MV3, CORS-safe background proxy), and C#/.NET 8 Windows tray app (<code>Ctrl+Shift+D</code> Win32 hotkey, WebView2 embed popup, ~78MB MSIX). <strong>Result:</strong> Live PWA via Docker/GHCR CI/CD on Oracle VPS behind Cloudflare Tunnel; 430+ Vitest tests across 37 suites.</p>
+      <p class="cv-psr">Multi-platform English etymology platform (PWA + CORS-safe MV3 Chrome Extension + C#/.NET 8 Windows tray app with <code>Ctrl+Shift+D</code> Win32 hotkey, WebView2 embed popup, ~78MB MSIX). Features 4-provider AI waterfall, L1/L2 cache, SM-2 flashcards, PayOS/Polar checkout, Docker/GHCR CI/CD on Oracle VPS, and 430+ Vitest tests across 37 suites.</p>
     </div>
 
     <div class="cv-item">
@@ -59,7 +58,7 @@
         <span class="cv-item-title">Zone Swing Trading Engine</span>
         <span class="cv-item-meta">Go, 54k+ LOC, Oracle VPS, Bybit V5 &amp; Binance WS</span>
       </div>
-      <p class="cv-psr"><strong>Problem:</strong> Discretionary crypto swing trading suffers from emotional execution and unverified signals. <strong>Solution:</strong> Pure Go engine (54k+ LOC, 35 CLI commands, 28 packages, 344 tests across 68 files) decoupling Binance Futures WS data from Bybit V5 HMAC-SHA256 execution using passive <code>PostOnly</code> Limit Maker orders across 14 pairs; PivotZone 1H (LIVE) + Donchian (paper), Equity Curve SMA50 risk sizing (0.35%&ndash;0.50%), Margin Cap invariant, SQLite WAL ledger, sub-1ms dashboard (<code>:8086</code>), Telegram alerts. <strong>Result:</strong> 24/7 Oracle Cloud VPS (<code>systemd</code>, $0/mo) reconciled with TradingView V22 oracles and 5,000-iteration Monte Carlo runs.</p>
+      <p class="cv-psr">Pure Go crypto futures engine (54k+ LOC, 35 CLI commands, 28 packages, 344 tests) decoupling Binance WS market feeds from Bybit V5 <code>PostOnly</code> Limit Maker execution across 14 pairs. Runs 24/7 on Oracle VPS ($0/mo) with Equity-Curve SMA50 sizing, Margin Cap invariant, SQLite WAL ledger, sub-1ms dashboard (<code>:8086</code>), and 5,000-run Monte Carlo validation.</p>
     </div>
 
     <div class="cv-item">
@@ -67,64 +66,41 @@
         <span class="cv-item-title">High-Concurrency Inventory Engine (<a href="https://github.com/namdt1610/limited-drop-platform" target="_blank" rel="noopener">GitHub</a>)</span>
         <span class="cv-item-meta">Go Fiber v3, SQLite WAL, SWMR, K6</span>
       </div>
-      <p class="cv-psr"><strong>Problem:</strong> Flash-sale thundering herds trigger race conditions and overselling. <strong>Solution:</strong> Single-Writer / Multi-Reader (SWMR) engine with 100-conn reader pool, 1-conn writer queue guarded by Tx Mutex, strict serializability (Stock = 1), PayOS webhooks, LocalStack S3, and K6 load tests. <strong>Result:</strong> ~10,000 writes/sec on a single SQLite node with p95 &lt; 0.1ms and zero overselling.</p>
+      <p class="cv-psr">Single-Writer / Multi-Reader (SWMR) flash-sale engine with 100-conn reader pool, Tx Mutex writer queue, strict serializability (Stock = 1), PayOS webhooks, and LocalStack S3. Benchmarked at ~10,000 writes/sec on a single SQLite node with p95 &lt;0.1ms and zero overselling.</p>
     </div>
 
     <div class="cv-item">
       <div class="cv-item-head">
-        <span class="cv-item-title">GoBacktest &mdash; Quantitative Strategy Evaluation Framework (<a href="https://github.com/namdt1610/gobacktest" target="_blank" rel="noopener">GitHub</a>)</span>
+        <span class="cv-item-title">GoBacktest &mdash; Quant Evaluation Framework (<a href="https://github.com/namdt1610/gobacktest" target="_blank" rel="noopener">GitHub</a>)</span>
         <span class="cv-item-meta">Go, Open Source, Walk-Forward, Monte Carlo</span>
       </div>
-      <p class="cv-psr"><strong>Problem:</strong> Notebook backtests overfit historical data with zero execution friction or out-of-sample checks. <strong>Solution:</strong> Open-source Go engine with chronological multi-symbol simulation (next-open fills, leg slippage), Walk-Forward &amp; Leave-One-Symbol-Out CV, stress testing (funding decay, +1 candle delay), and seedable Monte Carlo shuffling (5,000+ iterations). <strong>Result:</strong> Deterministic win rate, profit factor, CAGR, and drawdown distributions with zero dependencies.</p>
+      <p class="cv-psr">Zero-dependency Go backtesting engine with chronological next-open fills, leg slippage, funding APR decay, Walk-Forward &amp; Leave-One-Symbol-Out CV, and 5,000-iteration seedable Monte Carlo trade shuffling for empirical drawdown distributions.</p>
     </div>
 
     <div class="cv-item">
       <div class="cv-item-head">
-        <span class="cv-item-title">Outlaw &mdash; Rust Limit Order Book &amp; Binary WAL Engine</span>
+        <span class="cv-item-title">Outlaw &mdash; Rust Limit Order Book &amp; WAL Engine</span>
         <span class="cv-item-meta">Rust, Axum, Tokio, Binary WAL</span>
       </div>
-      <p class="cv-psr"><strong>Problem:</strong> Matching engines require sub-microsecond in-memory execution with crash-recoverable state. <strong>Solution:</strong> Built Rust limit order book with append-only binary WAL ledgers (<code>ledger.bin</code>, <code>trades.bin</code>), Axum/Tokio HTTP server, and micro-benchmarks isolating RAM execution from disk <code>fsync</code> bottlenecks. <strong>Result:</strong> Benchmarked at ~11M ops/sec in-memory with deterministic binary recovery on restart.</p>
-    </div>
-
-    <div class="cv-item">
-      <div class="cv-item-head">
-        <span class="cv-item-title">Quant Trading Monorepo &mdash; Vault 8386</span>
-        <span class="cv-item-meta">Go, Python, GCP Cloud Run, Binance, DNSE</span>
-      </div>
-      <p class="cv-psr"><strong>Problem:</strong> Capture non-directional statistical arbitrage across crypto derivatives and equities. <strong>Solution:</strong> Dual-engine system: (1) Cash &amp; Carry delta-neutral funding arb on Binance Futures (locking APR &gt; 119% with kill switch &lt; 10%); (2) HOSE VNDIAMOND ETF (FUEVFVND) I-NAV arb &amp; DCA via DNSE API on GCP Cloud Run. <strong>Result:</strong> 24/7 cloud execution with zero directional price risk.</p>
-    </div>
-
-    <div class="cv-item">
-      <div class="cv-item-head">
-        <span class="cv-item-title">minPOS &mdash; Offline-First Micro-Merchant POS</span>
-        <span class="cv-item-meta">Go Gin, SQLite WAL, Flutter</span>
-      </div>
-      <p class="cv-psr"><strong>Problem:</strong> Small retail/F&amp;B merchants need an ultra-fast POS that works reliably offline. <strong>Solution:</strong> Embedded Go backend (Gin, <code>modernc.org/sqlite</code> WAL, JWT, hardware-bound license CLI) paired with Flutter client with <code>CartController</code>, bill preview, order history, and Excel export. <strong>Result:</strong> Sub-50ms query latency and zero sales data loss.</p>
+      <p class="cv-psr">In-memory Rust limit order book paired with append-only binary WAL ledgers (<code>ledger.bin</code>, <code>trades.bin</code>) for deterministic crash recovery and an Axum/Tokio HTTP server, benchmarked at ~11M ops/sec in-memory.</p>
     </div>
   </section>
 
   <section class="cv-section">
     <h2>Technical Skills</h2>
     <div class="cv-skills-grid">
-      <p><strong>Languages:</strong> Go (Golang), TypeScript, JavaScript, Rust, C# (.NET 8), Python, Dart, SQL, C/C++</p>
-      <p><strong>Frameworks &amp; Platforms:</strong> Next.js 15/16, React 19, Go Fiber v3, Gin, Axum, Tokio, Flutter, Prisma ORM, HTMX, Tailwind CSS v4, Chrome Extension (MV3), WebView2 / Win32, D3.js</p>
-      <p><strong>Databases &amp; Storage:</strong> PostgreSQL, SQLite (WAL / SWMR), Redis / Upstash, Append-Only Binary WAL</p>
-      <p><strong>Architecture &amp; Systems:</strong> High-Concurrency SWMR, Circuit Breakers &amp; Backoff/Jitter, Order-Book Matching Engines, Algorithmic Execution (<code>PostOnly</code> Maker, Equity-Curve Risk Sizing), Walk-Forward &amp; Monte Carlo Validation, Multi-Provider AI Waterfalls, SM-2 Spaced Repetition, REST APIs, WebSockets</p>
-      <p><strong>DevOps &amp; Infrastructure:</strong> Linux (Ubuntu 24.04, systemd), Docker, GitHub Actions (GHCR CI/CD), Oracle Cloud VPS, Cloudflare Tunnel, GCP (Cloud Run, Compute Engine), Fly.io, Vercel, Vitest, K6 Load Testing, Puppeteer</p>
+      <p><strong>Languages:</strong> Go (Golang), TypeScript, JavaScript, Rust, C# (.NET 8), Python, Dart, SQL</p>
+      <p><strong>Frameworks &amp; Storage:</strong> Next.js 15/16, React 19, Go Fiber v3, Gin, Axum, Tokio, Prisma, PostgreSQL, SQLite (WAL/SWMR), Redis, Binary WAL</p>
+      <p><strong>Systems &amp; Quant:</strong> SWMR Concurrency, Circuit Breakers &amp; Backoff/Jitter, Order-Book Matching, <code>PostOnly</code> Execution, Walk-Forward &amp; Monte Carlo, Chrome MV3, WebView2</p>
+      <p><strong>Infra &amp; Testing:</strong> Linux (systemd), Docker, GitHub Actions (GHCR), Oracle VPS, Cloudflare Tunnel, GCP Cloud Run, Fly.io, Vitest, K6, Puppeteer</p>
     </div>
   </section>
 
   <section class="cv-section">
     <h2>Education &amp; Certifications</h2>
     <div class="cv-edu-grid">
-      <div>
-        <strong>Saigon University (SGU)</strong> &mdash; Software Engineering<br />
-        <span>Engineer Degree (2021 &ndash; 2026)</span>
-      </div>
-      <div>
-        <strong>Certifications</strong><br />
-        <span>TOEIC (760 R/L) &middot; AWS Cloud (In Progress)</span>
-      </div>
+      <div><strong>Saigon University (SGU)</strong> &mdash; B.E. Software Engineering (2021 &ndash; 2026)</div>
+      <div><strong>Certifications:</strong> TOEIC (760 R/L) &middot; AWS Cloud (In Progress)</div>
     </div>
   </section>
 </article>

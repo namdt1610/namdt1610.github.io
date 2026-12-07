@@ -64,10 +64,10 @@ function resolveChromeExecutable() {
     format: 'A4',
     printBackground: true,
     margin: {
-      top: '0.38in',
-      bottom: '0.38in',
-      left: '0.45in',
-      right: '0.45in'
+      top: '0.34in',
+      bottom: '0.34in',
+      left: '0.44in',
+      right: '0.44in'
     }
   });
 
