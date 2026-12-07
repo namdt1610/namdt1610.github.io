@@ -1,7 +1,7 @@
 # Zola configuration
 base_url = "https://namdt1610.github.io"
 title = "Nam (Tyler) Dang"
-description = "Software Engineer specializing in backend systems, database architecture, and full-stack SaaS performance."
+description = "Software Engineer specializing in high-concurrency backend systems, quantitative trading engines, database architecture, and full-stack AI SaaS."
 default_language = "en"
 minify_html = true
 generate_feeds = true

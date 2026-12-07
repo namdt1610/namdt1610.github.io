@@ -15,7 +15,7 @@
 
 <header>
   <h2>Software Engineer</h2>
-  <p>Software Engineer specializing in backend systems, high-concurrency database architectures, quantitative trading engines, and production full-stack SaaS. Experienced in designing resilient distributed edge agents, low-latency transaction engines, algorithmic backtesting frameworks, and enterprise .NET web systems.</p>
+  <p>Software Engineer specializing in high-concurrency backend systems, quantitative trading engines, database architecture, and production full-stack AI SaaS. Experienced in designing resilient distributed edge agents, low-latency order-book and transaction engines, algorithmic backtesting frameworks, and native Windows/Rust tooling.</p>
   <p>
     <a href="/resume" class="btn btn-primary">View Full Resume</a>
     <a href="https://github.com/namdt1610" target="_blank" rel="noopener" class="btn">GitHub</a>
@@ -25,26 +25,26 @@
 <section>
   <header><h2>Core Specializations</h2></header>
   <div class="terminal-card">
-    <header>High-Concurrency Backend &amp; Distributed Systems</header>
-    <div>High-throughput distributed systems with Go (Fiber v3, Gin, goroutines, sync pools), ASP.NET Core 9 (Clean Architecture, EF Core, PostgreSQL), and Rust. Focused on transactional reliability, circuit breakers, exponential backoff with jitter, and zero-allocation pipelines.</div>
+    <header>High-Concurrency Backend &amp; Systems Engineering</header>
+    <div>High-throughput backend and systems software with Go (Fiber v3, Gin, goroutines, sync primitives), Rust (Axum, Tokio, binary WAL matching engines), and C# / .NET 8 (Win32 P/Invoke, WebView2, MSIX). Focused on transactional reliability, circuit breakers, exponential backoff with jitter, and zero-allocation pipelines.</div>
   </div>
   <div class="terminal-card">
     <header>Database Architecture &amp; High-Throughput Storage</header>
-    <div>Engineered Single-Writer / Multi-Reader (SWMR) architectures with SQLite WAL mode (~10,000 writes/sec), PostgreSQL/Neon with strict ACID isolation, and automated database backups with data pruning.</div>
+    <div>Engineered Single-Writer / Multi-Reader (SWMR) architectures with SQLite WAL mode (~10,000 writes/sec, p95 &lt; 0.1ms), PostgreSQL on self-managed VPS and Neon, multi-tier L1/L2 caching, immutable append-only binary WAL ledgers, and automated backups with data pruning.</div>
   </div>
   <div class="terminal-card">
     <header>Quantitative Trading &amp; Backtesting Engines</header>
-    <div>Built deterministic trading algorithms, multi-symbol backtesting frameworks (GoBacktest), reverse-engineered algorithmic signal parsers (PivotZone / ~46k LOC Go), Cash &amp; Carry delta-neutral funding arbitrage, and seedable Monte Carlo stress testing.</div>
+    <div>Built 24/7 live crypto futures execution engines in Go (54k+ LOC, Binance WS + Bybit V5 <code>PostOnly</code> Limit Maker, Equity-Curve SMA50 sizing), open-source Walk-Forward &amp; Monte Carlo framework (<code>GoBacktest</code>), Cash &amp; Carry delta-neutral funding arbitrage, and on-chain EVM snipers.</div>
   </div>
   <div class="terminal-card">
-    <header>Full-Stack SaaS &amp; AI-Augmented Platforms</header>
-    <div>Production web applications with Next.js 15/16, React 19, TypeScript 5.9, TailwindCSS v4, TanStack Router &amp; Query, dynamic multi-provider AI waterfall (Gemini 2.5 Flash, DeepSeek, Claude), D3.js interactive graphs, and dual payment pipelines (PayOS VietQR + Polar.sh/PayPal).</div>
+    <header>Full-Stack SaaS, AI Systems &amp; Cross-Platform Clients</header>
+    <div>Production web applications with Next.js 15/16, React 19, TypeScript 5.9, Tailwind CSS v4, Prisma, multi-provider AI failover waterfalls (Gemini 2.5 Flash, DeepSeek V3, GPT-4o-mini, Claude, Groq), D3.js interactive graphs, Chrome Extensions (MV3), installable PWAs, and dual payment pipelines (PayOS VietQR + Polar.sh).</div>
   </div>
 </section>
 
 <section>
   <header><h2>Featured Projects &amp; Systems</h2></header>
-  
+
   <div class="terminal-card">
     <header>ITAM Telemetry System <span class="badge">Go / SQLite WAL / HTMX / GPO Daemon</span></header>
     <div>
@@ -56,12 +56,32 @@
   </div>
 
   <div class="terminal-card">
-    <header>Radixify &mdash; Full-Stack AI Linguistic SaaS <span class="badge">Next.js 15 / TypeScript 5.9 / Prisma / PostgreSQL / Gemini / D3.js</span></header>
+    <header>Radixify &mdash; Multi-Platform AI Linguistic SaaS <span class="badge">Next.js 15 / TypeScript 5.9 / Prisma / PostgreSQL / Chrome MV3 / PWA</span></header>
     <div>
       <p><strong>Problem:</strong> Memorizing English vocabulary through rote learning fails to impart morphological structure, root origins, or long-term retention.</p>
-      <p><strong>Solution:</strong> Built full-stack SaaS with 3-pillar breakdown: Morpheme DNA decomposition (T&aacute;ch), ancestral etymology trees with SVG B&eacute;zier curves, and physics-based D3.js synaptic neuron maps. Features SM-2 Spaced Repetition flashcards, multi-tier cache (L1 LRU + L2 PostgreSQL), dynamic AI waterfall (Gemini 2.5 Flash &rarr; DeepSeek V3 &rarr; GPT-4o-mini &rarr; Groq) with morphotactic state machine fallback, automated PayOS VietQR + Polar.sh/PayPal checkout, and Remotion video render pipeline.</p>
-      <p><strong>Result:</strong> Live in production at radixify.app with 155 passing Vitest tests, sub-second latency, and bilingual EN/VI localization.</p>
-      <p><a href="https://radixify.app" target="_blank" rel="noopener">View Live App &rarr;</a> &middot; <a href="https://github.com/namdt1610/word-splitter" target="_blank" rel="noopener">GitHub &rarr;</a></p>
+      <p><strong>Solution:</strong> Built full-stack SaaS with Morpheme DNA + syllable &amp; closed-prefix decomposition, SVG B&eacute;zier etymology trees, and D3.js synaptic neuron maps. Features SM-2 Spaced Repetition flashcards, L1/L2 cache + 4-provider AI waterfall (Gemini 2.5 Flash &rarr; DeepSeek V3 &rarr; GPT-4o-mini &rarr; Groq) with plain B1 English guardrails, PayOS VietQR + Polar.sh checkout, Chrome Extension (MV3 with CORS-safe background service worker proxy, selection popup modes, options page), and Docker/GHCR CI/CD deployment with rollback on Oracle VPS behind Cloudflare Tunnel.</p>
+      <p><strong>Result:</strong> Live in production at radixify.app as an installable PWA with 430+ automated Vitest tests across 37 test suites, sub-second latency, and EN/VI localization.</p>
+      <p><a href="https://radixify.app" target="_blank" rel="noopener">View Live App &rarr;</a> &middot; <span class="dim">Private Repo</span></p>
+    </div>
+  </div>
+
+  <div class="terminal-card">
+    <header>Radixify Desktop &mdash; System-Wide Windows Lookup App <span class="badge">C# / .NET 8 / WebView2 / Win32 P/Invoke / MSIX</span></header>
+    <div>
+      <p><strong>Problem:</strong> Looking up unfamiliar English words across PDFs, Word, and desktop chat apps forces context-switching to a browser tab.</p>
+      <p><strong>Solution:</strong> Built lightweight Windows tray app with global <code>Ctrl+Shift+D</code> hotkey (<code>HotKeyWindow</code>, Win32 P/Invoke), non-destructive clipboard selection capture, cursor-anchored embedded WebView2 popup rendering <code>radixify.app?embed=1</code> without duplicating frontend/API code, and self-contained MSIX Store packaging with dual-mode autostart (registry vs packaged <code>startupTask</code>).</p>
+      <p><strong>Result:</strong> Instant zero-context-switch word lookup in any Windows app; ~78MB self-contained MSIX build with zero runtime drift from web production.</p>
+      <p><span class="dim">Private Repo</span></p>
+    </div>
+  </div>
+
+  <div class="terminal-card">
+    <header>Zone Swing Trading Engine <span class="badge">Go / 54k LOC / Oracle VPS / Bybit V5 &amp; Binance WS</span></header>
+    <div>
+      <p><strong>Problem:</strong> Discretionary crypto swing traders suffer from emotional execution, delayed signal detection, and unverified indicator logic.</p>
+      <p><strong>Solution:</strong> Engineered pure Go algorithmic trading engine (54,000+ LOC, 35 CLI commands, 28 internal packages, 344 Go tests across 68 test files) decoupling Binance Futures WebSocket market data from Bybit V5 HMAC-SHA256 live execution using passive <code>PostOnly</code> Limit Maker orders at proximal zone edges across 14 perpetual pairs. Runs PivotZone 1H Supply/Demand retest (LIVE) and Donchian Swing (paper) with Equity Curve SMA50 drawdown contraction defense (-30% risk), Margin Cap invariant, immutable SQLite WAL ledger (<code>bybit_order_id</code> dedup), sub-1ms Web Dashboard (<code>:8086</code>), and Telegram alerts.</p>
+      <p><strong>Result:</strong> Running 24/7 on Oracle Cloud Always Free VPS (<code>systemd</code>, $0/month), reconciled against TradingView V22 oracles and 5,000-iteration Monte Carlo validation.</p>
+      <p><span class="dim">Private Repo</span></p>
     </div>
   </div>
 
@@ -76,16 +96,6 @@
   </div>
 
   <div class="terminal-card">
-    <header>Zone Swing Trading Engine <span class="badge">Go 1.22 / 46k LOC / Fly.io / Telegram Bot</span></header>
-    <div>
-      <p><strong>Problem:</strong> Discretionary crypto swing traders suffer from emotional execution, delayed signal detection, and unverified indicator logic.</p>
-      <p><strong>Solution:</strong> Engineered high-performance algorithmic trading engine in Go (~46,000 LOC, 31 CLI commands, 27 internal packages, 78 tests) featuring reverse-engineered PivotZone algorithmic model with strict parity validation against TradingView signals, multi-tier pivot prominence active zone selection, FVG/regime filters, and automated Telegram alert dispatching.</p>
-      <p><strong>Result:</strong> Deployed as 24/7 background daemon on Fly.io/VPS with automated state persistence and comprehensive multi-asset backtest cache (BTC, ETH, SOL, SUI, XRP).</p>
-      <p><a href="https://github.com/namdt1610/zone-swing-bot" target="_blank" rel="noopener">View Repository &rarr;</a></p>
-    </div>
-  </div>
-
-  <div class="terminal-card">
     <header>GoBacktest &mdash; Quantitative Strategy Evaluation Framework <span class="badge">Go / Open Source / Walk-Forward / Monte Carlo</span></header>
     <div>
       <p><strong>Problem:</strong> Crypto backtests typically overfit historical data in notebook scripts with no execution stress, no slippage modeling, and zero out-of-sample discipline.</p>
@@ -96,12 +106,12 @@
   </div>
 
   <div class="terminal-card">
-    <header>TapHoaNho &mdash; Retail Store Management ERP <span class="badge">ASP.NET Core 9 / PostgreSQL / React 19 / TanStack Router</span></header>
+    <header>Outlaw &mdash; In-Memory Limit Order Book &amp; WAL Engine <span class="badge">Rust / Axum / Tokio / Binary WAL</span></header>
     <div>
-      <p><strong>Problem:</strong> Retail multi-branch operations require cohesive batch inventory tracking, supplier management, dynamic promotion policies, and POS checkout.</p>
-      <p><strong>Solution:</strong> ASP.NET Core 9 Web API using Clean Architecture, Repository &amp; Unit of Work pattern, AutoMapper, FluentValidation, and JWT + HttpOnly Cookies. Frontend built with React 19, TypeScript, TanStack Router (type-safe routing), TanStack Query, Zustand, and Ant Design. Integrated camera QR code scanning for product lookup and robust draft order handling.</p>
-      <p><strong>Result:</strong> Strict domain isolation, end-to-end transactional consistency across orders/stock, and zero frontend runtime route mismatches.</p>
-      <p><a href="https://github.com/namdt1610/shiny-carnival" target="_blank" rel="noopener">View Repository &rarr;</a></p>
+      <p><strong>Problem:</strong> Exchange matching engines must match limit orders with sub-microsecond throughput while preserving crash-recoverable state.</p>
+      <p><strong>Solution:</strong> Built a Rust limit order book matching engine with append-only binary WAL ledgers (<code>ledger.bin</code>, <code>trades.bin</code>) for deterministic crash recovery, Axum/Tokio HTTP interface, and micro-benchmarks isolating L1/RAM execution from disk <code>fsync</code> and network bottlenecks.</p>
+      <p><strong>Result:</strong> Benchmarked at ~11M ops/sec in-memory with deterministic binary recovery on restart.</p>
+      <p><span class="dim">Private Repo</span></p>
     </div>
   </div>
 
@@ -116,46 +126,66 @@
   </div>
 
   <div class="terminal-card">
-    <header>build-a-pc &mdash; AI PC Compatibility Engine <span class="badge">Next.js 16 / React 19 / TailwindCSS v4 / Gemini 2.5 Flash</span></header>
+    <header>build-a-pc &mdash; AI PC Compatibility Engine <span class="badge">Next.js 16 / React 19 / Tailwind CSS v4 / Gemini 2.5 Flash</span></header>
     <div>
       <p><strong>Problem:</strong> Selecting matching PC components without bottlenecks requires manual cross-referencing of complex technical specifications.</p>
       <p><strong>Solution:</strong> Built interactive PC builder engine featuring natural language goal parsing via Gemini 2.5 Flash with structured JSON schema output (/api/parse-goal), strict component compatibility validation rules (CPU socket, chipset, DDR4/DDR5, PSU headroom, GPU clearance), dynamic game FPS &amp; AI inference token estimators, and SEO landing pages.</p>
       <p><strong>Result:</strong> Production web app with sub-second hardware matching, live affiliate link generation, and zero runtime layout shift.</p>
-      <p><a href="https://build-a-pc.vercel.app" target="_blank" rel="noopener">View Live App &rarr;</a> &middot; <a href="https://github.com/namdt1610/build-a-pc" target="_blank" rel="noopener">GitHub &rarr;</a></p>
+      <p><a href="https://build-a-pc.vercel.app" target="_blank" rel="noopener">View Live App &rarr;</a> &middot; <span class="dim">Private Repo</span></p>
     </div>
   </div>
 </section>
 
 <section>
   <header><h2>Trading, Blockchain &amp; Quant Systems</h2></header>
-  
+
   <div class="terminal-card">
     <header>Quant Trading Monorepo &mdash; Vault 8386 <span class="badge">Go / Python / GCP Cloud Run / Binance / DNSE</span></header>
     <div>
       <p><strong>Problem:</strong> Capture non-directional statistical arbitrage across traditional securities and crypto derivatives.</p>
       <p><strong>Solution:</strong> Dual-engine architecture: (1) Cash &amp; Carry Funding Rate Arbitrage on Binance Futures (Spot Long + Short Perp x1 Delta-neutral, locking funding APR &gt; 119% with automated kill switch on yield decay &lt; 10%); (2) HOSE ETF I-NAV Arbitrage &amp; automated DCA for VNDIAMOND ETF (FUEVFVND) via DNSE API on GCP Cloud Run.</p>
       <p><strong>Result:</strong> 24/7 automated cloud execution with zero directional price exposure.</p>
-      <p><a href="https://github.com/namdt1610/quant_crypto_trading" target="_blank" rel="noopener">View Repository &rarr;</a></p>
+      <p><span class="dim">Private Repo</span></p>
     </div>
   </div>
 
   <div class="terminal-card">
-    <header>Academy AI Coin Due-Diligence Engine <span class="badge">Next.js 16 / React 19 / Claude / Gemini / Prisma</span></header>
+    <header>Base Memecoin Sniper Engine <span class="badge">Go / EVM WebSocket / Zerolog / Parallel Filters</span></header>
+    <div>
+      <p><strong>Problem:</strong> Newly created DEX liquidity pools on Base require millisecond event detection and automated rug-pull screening before execution.</p>
+      <p><strong>Solution:</strong> Built Go WebSocket sniper listening for <code>PairCreated</code> events with parallel goroutine filters (liquidity &gt;2 ETH check, honeypot contract simulation, ownership renouncement verification), zero-allocation <code>zerolog</code> logging, dry-run mode, and pre-signed gas-optimized transactions.</p>
+      <p><strong>Result:</strong> Concurrent sub-second token vetting and safe dry-run/live execution pipeline.</p>
+      <p><span class="dim">Private Repo</span></p>
+    </div>
+  </div>
+
+  <div class="terminal-card">
+    <header>Academy AI Coin Due-Diligence Engine <span class="badge">Next.js 16 / React 19 / Claude / Gemini / OpenAI / Prisma 7</span></header>
     <div>
       <p><strong>Problem:</strong> Crypto token research suffers from promotional hype and LLM hallucinations over financial metrics.</p>
       <p><strong>Solution:</strong> 7-factor hybrid due-diligence engine combining quantitative metrics with multi-agent LLM analysis (Anthropic Claude, Google Gemini, OpenAI) across VCs &amp; Market Makers, Business Model, Team, Tokenomics, Community, Market Structure, and Investment Thesis using weighted scoring rubrics.</p>
       <p><strong>Result:</strong> Structured, fact-verified institutional-style crypto research reports without fabricated numbers.</p>
-      <p><a href="https://github.com/namdt1610/onchain-rating-project" target="_blank" rel="noopener">View Repository &rarr;</a></p>
+      <p><span class="dim">Private Repo</span></p>
     </div>
   </div>
 
   <div class="terminal-card">
-    <header>Multi-Chain Airdrop &amp; Node Infrastructure <span class="badge">TypeScript / Docker / Fly.io / Discord Webhooks</span></header>
+    <header>Risk Position Size Calculator <span class="badge">Next.js 16 / React 19 / TypeScript / KaTeX / Fly.io</span></header>
+    <div>
+      <p><strong>Problem:</strong> Traders miscalculate position sizing and leverage limits across varying stop-loss distances, causing inconsistent account risk.</p>
+      <p><strong>Solution:</strong> Built pure risk-based position sizing web app with KaTeX mathematical derivations (<code>/math</code>, <code>/research</code>, <code>/report</code>), zero-flash theme initialization, event logging, and containerized Docker deployment on Fly.io (<code>sin</code>).</p>
+      <p><strong>Result:</strong> Instant risk-normalized position sizing deployed on Fly.io with transparent mathematical proofs.</p>
+      <p><span class="dim">Private Repo</span></p>
+    </div>
+  </div>
+
+  <div class="terminal-card">
+    <header>Multi-Chain Airdrop &amp; Node Infrastructure <span class="badge">TypeScript / Docker / GCP PM2 / Discord Webhooks</span></header>
     <div>
       <p><strong>Problem:</strong> Managing testnet/mainnet node infrastructure and distributed transaction workflows across multiple blockchains requires high reliability and zero amnesia across restarts.</p>
-      <p><strong>Solution:</strong> TypeScript daemon automating farming actions across 14 EVM/non-EVM networks (Monad, Berachain, Linea, Scroll, Taiko, Base, etc.), complete with remote node health checks, persistent state retention across process restarts, and real-time Discord notification webhooks.</p>
+      <p><strong>Solution:</strong> TypeScript daemon automating farming actions across 14 EVM/non-EVM networks (Monad, Berachain, Linea, Scroll, Taiko, Base, etc.), deployed via GCP PM2 and Docker with remote node health checks, persistent state retention across process restarts, and real-time Discord notification webhooks.</p>
       <p><strong>Result:</strong> Continuous multi-network node management and automated farming execution.</p>
-      <p><a href="https://github.com/namdt1610/trading_system" target="_blank" rel="noopener">View Repository &rarr;</a></p>
+      <p><span class="dim">Private Repo</span></p>
     </div>
   </div>
 
@@ -165,7 +195,7 @@
       <p><strong>Problem:</strong> Retail investors in Vietnam stock market need disciplined, volatility-adjusted Dollar-Cost Averaging without emotional panic during drawdowns.</p>
       <p><strong>Solution:</strong> Go CLI tool consuming daily equity data via Yahoo Finance API, calculating 14-day RSI, 20-day Bollinger Bands, and drawdown from 52-week highs to generate tiered action signals (Wait / DCA / Buy Strong / All-in on Extreme Fear) and dispatching automated daily email briefings via Resend API.</p>
       <p><strong>Result:</strong> Zero-maintenance automated daily market monitoring for VN30 banking stocks.</p>
-      <p><a href="https://github.com/namdt1610/dca-cli" target="_blank" rel="noopener">View Repository &rarr;</a></p>
+      <p><span class="dim">Private Repo</span></p>
     </div>
   </div>
 </section>
@@ -190,4 +220,3 @@
   </p>
 </footer>
 {% endblock %}
-

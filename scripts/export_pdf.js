@@ -1,11 +1,47 @@
+const fs = require('fs');
+const os = require('os');
+const path = require('path');
 const puppeteer = require('puppeteer');
 
+function resolveChromeExecutable() {
+  if (process.env.CHROME_PATH && fs.existsSync(process.env.CHROME_PATH)) {
+    return process.env.CHROME_PATH;
+  }
+
+  const candidates = [];
+  const playwrightCacheDir = path.join(os.homedir(), '.cache', 'ms-playwright');
+  if (fs.existsSync(playwrightCacheDir)) {
+    for (const entry of fs.readdirSync(playwrightCacheDir).sort().reverse()) {
+      if (entry.startsWith('chromium-')) {
+        candidates.push(path.join(playwrightCacheDir, entry, 'chrome-linux64', 'chrome'));
+      }
+    }
+  }
+
+  candidates.push(
+    '/usr/bin/google-chrome',
+    '/usr/bin/chromium',
+    '/usr/bin/chromium-browser',
+    '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome'
+  );
+
+  return candidates.find((candidate) => fs.existsSync(candidate));
+}
+
 (async () => {
-  console.log('Launching headless browser...');
-  const browser = await puppeteer.launch({
-    executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome',
+  const executablePath = resolveChromeExecutable();
+  console.log('Launching headless browser...', executablePath || '(puppeteer default)');
+  const launchOptions = {
     headless: true
-  });
+  };
+  if (executablePath) {
+    launchOptions.executablePath = executablePath;
+  }
+  if (process.platform === 'linux') {
+    launchOptions.args = ['--no-sandbox', '--disable-setuid-sandbox'];
+  }
+
+  const browser = await puppeteer.launch(launchOptions);
   const page = await browser.newPage();
   
   console.log('Navigating to http://127.0.0.1:1111/resume...');
