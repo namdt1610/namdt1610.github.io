@@ -1,17 +1,24 @@
 {% extends "base.html" %}
+{% block title %}{{ page.title }} — {{ config.title }}{% endblock %}
+{% block main_class %}container-narrow{% endblock %}
 {% block content %}
-<a href="/blog">&larr; Back to Notes</a>
-<header>
+<a href="/blog" class="back-link">&larr; Back to Notes</a>
+
+<header class="post-header">
   <h1>{{ page.title }}</h1>
-  <p class="dim">{{ page.date | date(format="%B %d, %Y") }} &middot; {{ page.reading_time }} min read</p>
+  <p class="post-meta">{{ page.date | date(format="%B %d, %Y") }} &middot; {{ page.reading_time }} min read</p>
 </header>
 
-<article>
+<article class="prose">
   {{ page.content | safe }}
 </article>
 
-<footer>
-  <hr />
-  <p class="dim">DANG TRAN NAM &copy; {{ now() | date(format="%Y") }} &middot; <a href="mailto:nam.dt161@gmail.com">Contact</a></p>
+<footer class="site-footer">
+  <span>DANG TRAN NAM &copy; {{ now() | date(format="%Y") }}</span>
+  <div class="footer-links">
+    <a href="/blog">All Notes</a>
+    <a href="mailto:nam.dt161@gmail.com">Email</a>
+    <a href="https://github.com/namdt1610" target="_blank" rel="noopener">GitHub</a>
+  </div>
 </footer>
 {% endblock %}

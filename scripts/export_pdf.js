@@ -46,9 +46,14 @@ function resolveChromeExecutable() {
   
   console.log('Navigating to http://127.0.0.1:1111/resume...');
   await page.goto('http://127.0.0.1:1111/resume', { waitUntil: 'networkidle0' });
+  await page.emulateMediaType('print');
 
-  // Hide UI elements that shouldn't be in the PDF
-  await page.evaluate(() => {
+  // Force light paper theme, wait for fonts, and hide UI-only elements
+  await page.evaluate(async () => {
+    document.documentElement.dataset.theme = 'light';
+    if (document.fonts && document.fonts.ready) {
+      await document.fonts.ready;
+    }
     const noPrintElements = document.querySelectorAll('.no-print');
     noPrintElements.forEach(el => el.style.display = 'none');
   });
@@ -59,10 +64,10 @@ function resolveChromeExecutable() {
     format: 'A4',
     printBackground: true,
     margin: {
-      top: '0.4in',
-      bottom: '0.4in',
-      left: '0.4in',
-      right: '0.4in'
+      top: '0.38in',
+      bottom: '0.38in',
+      left: '0.45in',
+      right: '0.45in'
     }
   });
 
